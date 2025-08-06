@@ -23,7 +23,7 @@ public class hashtable {
 	System.out.println(ex.entrySet());
 	System.out.println();
 		System.out.println(ex);
-		
+		// Pravin mass
 		
 		
 		
